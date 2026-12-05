@@ -1,0 +1,15 @@
+[package]
+name = "alertondown"
+version = "1.0.0"
+edition = "2021"
+description = "Lightweight Rust SDK for AlertOnDown.com global uptime monitoring, dead-man's-switch cron heartbeats & free edge diagnostics."
+license = "MIT"
+homepage = "https://alertondown.com"
+repository = "https://github.com/dubeychandan996/alertondown-rs"
+documentation = "https://alertondown.com/docs/api"
+keywords = ["alertondown", "uptime", "monitoring", "cron", "heartbeat"]
+categories = ["api-bindings", "web-programming::http-client"]
+
+[dependencies]
+ureq = { version = "2", default-features = false, features = ["tls", "json"] }
+serde_json = "1"
